@@ -1,0 +1,43 @@
+#! /c/Source/iverilog-install/bin/vvp
+:ivl_version "12.0 (devel)" "(s20150603-1539-g2693dd32b)";
+:ivl_delay_selection "TYPICAL";
+:vpi_time_precision + 0;
+:vpi_module "C:\iverilog\lib\ivl\system.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_sys.vpi";
+:vpi_module "C:\iverilog\lib\ivl\vhdl_textio.vpi";
+:vpi_module "C:\iverilog\lib\ivl\v2005_math.vpi";
+:vpi_module "C:\iverilog\lib\ivl\va_math.vpi";
+S_0000023929745550 .scope module, "pc_adder_tb" "pc_adder_tb" 2 1;
+ .timescale 0 0;
+v0000023929745910_0 .var "current_pc", 31 0;
+v000002392978b840_0 .net "next_pc", 31 0, L_00000239297438f0;  1 drivers
+S_00000239297456e0 .scope module, "dut" "pc_adder" 2 17, 3 1 0, S_0000023929745550;
+ .timescale 0 0;
+    .port_info 0 /INPUT 32 "current_pc";
+    .port_info 1 /OUTPUT 32 "next_pc";
+L_000002392978b8e8 .functor BUFT 1, C4<00000000000000000000000000000100>, C4<0>, C4<0>, C4<0>;
+v00000239296fec20_0 .net/2u *"_ivl_0", 31 0, L_000002392978b8e8;  1 drivers
+v0000023929712c30_0 .net "current_pc", 31 0, v0000023929745910_0;  1 drivers
+v0000023929745870_0 .net "next_pc", 31 0, L_00000239297438f0;  alias, 1 drivers
+L_00000239297438f0 .arith/sum 32, v0000023929745910_0, L_000002392978b8e8;
+    .scope S_0000023929745550;
+T_0 ;
+    %vpi_call 2 5 "$dumpfile", "pc_adder_wave.vcd" {0 0 0};
+    %vpi_call 2 6 "$dumpvars", 32'sb00000000000000000000000000000000, S_0000023929745550 {0 0 0};
+    %vpi_call 2 8 "$display", "Time |  current_pc  | next_pc" {0 0 0};
+    %vpi_call 2 9 "$monitor", "%t | %h  | %h", $time, v0000023929745910_0, v000002392978b840_0 {0 0 0};
+    %pushi/vec4 4, 0, 32;
+    %store/vec4 v0000023929745910_0, 0, 32;
+    %delay 10, 0;
+    %pushi/vec4 8, 0, 32;
+    %store/vec4 v0000023929745910_0, 0, 32;
+    %delay 10, 0;
+    %vpi_call 2 14 "$finish" {0 0 0};
+    %end;
+    .thread T_0;
+# The file index is used to find the file name in the following table.
+:file_names 4;
+    "N/A";
+    "<interactive>";
+    "pc_adder_tb.v";
+    "pc_adder.v";
