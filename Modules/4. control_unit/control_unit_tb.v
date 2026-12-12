@@ -14,6 +14,7 @@ module control_unit_tb ();
 
         $display ("time | zero | funct7 | funct3 | opcode | pc_src | result_src | memwrite | alu_src | regwrite | immsrc | alu_control");
         $monitor ("%t | %b | %h | %h | %h | %b | %b | %b | %b | %b | %h | %h", $time, zero, funct7, funct3, opcode, pc_src , result_src, memwrite, alu_src, regwrite, imm_src, alu_control);
+        
         zero = 1'b0; funct7 = 7'b0000000; funct3 = 3'b000; opcode = 7'b0000000; #10;  //initial
         zero = 1'b0; funct7 = 7'b0000000; funct3 = 3'b010; opcode = 7'b0000011; #10;  //lw
         zero = 1'b0; funct7 = 7'b0000000; funct3 = 3'b010; opcode = 7'b0100011; #10;  //sw

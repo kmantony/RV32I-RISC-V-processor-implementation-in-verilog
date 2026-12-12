@@ -16,8 +16,8 @@ module register (
         for (i=0; i<32; i=i+1) 
             reg_memory[i] <= {32{1'b0}};
       end
-      else begin
-            reg_memory[rd] <= (regwrite && (rd!=0))? wd : reg_memory[rd];
+      else if (regwrite && (rd!=0)) begin
+            reg_memory[rd] <= wd;
       end
     end
 endmodule

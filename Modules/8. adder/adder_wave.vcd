@@ -1,0 +1,40 @@
+$date
+	Sat Dec 12 20:33:57 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module adder_tb $end
+$var wire 32 ! sum [31:0] $end
+$var reg 32 " in1 [31:0] $end
+$var reg 32 # in2 [31:0] $end
+$scope module dut $end
+$var wire 32 $ in1 [31:0] $end
+$var wire 32 % in2 [31:0] $end
+$var wire 32 & sum [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b1100 &
+b1000 %
+b100 $
+b1000 #
+b100 "
+b1100 !
+$end
+#10
+b10100 #
+b10100 %
+b100100 !
+b100100 &
+b10000 "
+b10000 $
+#20
