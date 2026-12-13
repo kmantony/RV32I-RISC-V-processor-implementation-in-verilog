@@ -1,7 +1,7 @@
-single cycle architecture:
+**single cycle architecture:**
 ![single cycle architectur](images/single%20cycle/single_cycle_architecture.png)
 
-single cycle result with no values loaded:
+**single cycle result with no values loaded:**
 VCD info: dumpfile single_cycle_processor.vcd opened for output.
 time | rst | pc | instruction_word | writeback_result
                    0 | 1 | 00000000 | 00940333 | 00000000
@@ -19,7 +19,7 @@ time | rst | pc | instruction_word | writeback_result
 single_cycle_processor_tb.v:21: $finish called at 110 (1s)
 ![single cycle architectur](images/single%20cycle/single_cyclenovalues.png)
 
-single cycle result with values 5 and 10 pre loaded in registers S0 and S1 respectively (check register.v in single cycle processor folder):
+**single cycle result with values 5 and 10 pre loaded in registers S0 and S1 respectively (check register.v in single cycle processor folder):**
 VCD info: dumpfile single_cycle_processor.vcd opened for output.
 time | rst | pc | instruction_word | writeback_result
                    0 | 1 | 00000000 | 00940333 | 00000000
