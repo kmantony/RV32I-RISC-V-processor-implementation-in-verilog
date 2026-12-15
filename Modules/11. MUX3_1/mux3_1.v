@@ -11,4 +11,5 @@ module mux3_1(
             default: out = 32'd0;
         endcase
     end
+
 endmodule
