@@ -1,0 +1,146 @@
+$date
+	Tue Dec 15 21:34:18 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module control_unit_tb $end
+$var wire 2 ! result_src [1:0] $end
+$var wire 1 " regwrite $end
+$var wire 1 # memwrite $end
+$var wire 1 $ jump $end
+$var wire 2 % imm_src [1:0] $end
+$var wire 1 & branch $end
+$var wire 1 ' alu_src $end
+$var wire 3 ( alu_control [2:0] $end
+$var reg 3 ) funct3 [2:0] $end
+$var reg 7 * funct7 [6:0] $end
+$var reg 7 + opcode [6:0] $end
+$scope module dut $end
+$var wire 3 , funct3 [2:0] $end
+$var wire 7 - funct7 [6:0] $end
+$var wire 7 . opcode [6:0] $end
+$var reg 3 / alu_control [2:0] $end
+$var reg 1 ' alu_src $end
+$var reg 1 & branch $end
+$var reg 2 0 imm_src [1:0] $end
+$var reg 1 $ jump $end
+$var reg 1 # memwrite $end
+$var reg 1 " regwrite $end
+$var reg 2 1 result_src [1:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 1
+b0 0
+b0 /
+b0 .
+b0 -
+b0 ,
+b0 +
+b0 *
+b0 )
+b0 (
+0'
+0&
+b0 %
+0$
+0#
+0"
+b0 !
+$end
+#10
+1"
+1'
+b1 !
+b1 1
+b11 +
+b11 .
+b10 )
+b10 ,
+#20
+b1 %
+b1 0
+1#
+0"
+1'
+b0 !
+b0 1
+b100011 +
+b100011 .
+#30
+1"
+b0 %
+b0 0
+0'
+0#
+b110011 +
+b110011 .
+b0 )
+b0 ,
+#40
+b1 (
+b1 /
+1"
+b100000 *
+b100000 -
+#50
+b101 (
+b101 /
+1"
+b10 )
+b10 ,
+b0 *
+b0 -
+#60
+b11 (
+b11 /
+1"
+b110 )
+b110 ,
+#70
+b10 (
+b10 /
+1"
+b111 )
+b111 ,
+#80
+1'
+b0 (
+b0 /
+1"
+b10011 +
+b10011 .
+b0 )
+b0 ,
+#90
+b1 (
+b1 /
+b10 %
+b10 0
+1&
+0"
+0'
+b1100011 +
+b1100011 .
+#100
+1$
+1"
+b10 !
+b10 1
+b0 (
+b0 /
+b11 %
+b11 0
+0&
+b1101111 +
+b1101111 .
+#110

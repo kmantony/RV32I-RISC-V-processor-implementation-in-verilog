@@ -1,0 +1,23 @@
+module register (
+    input clk, rst, regwrite,
+    input [4:0] rs1, rs2, rd,    // rs1 => InstrD[19:15], rs2 => InstrD[24:20], rd => RdW
+    input [31:0] wd,             // ResultW
+    output wire [31:0] rd1, rd2
+);
+  
+    reg [31:0] reg_memory [0:31];
+    integer i;
+
+    assign rd1 = (rst || (rs1 == 5'd0)) ? 32'd0 : reg_memory[rs1];
+    assign rd2 = (rst || (rs2 == 5'd0)) ? 32'd0 : reg_memory[rs2];
+
+    always @ (negedge clk, posedge rst) begin
+      if (rst) begin
+        for (i = 0; i < 32; i = i + 1) 
+            reg_memory[i] <= 32'd0;
+      end
+      else if (regwrite && (rd != 5'd0)) begin
+            reg_memory[rd] <= wd;
+      end
+    end
+endmodule

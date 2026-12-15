@@ -1,0 +1,56 @@
+$date
+	Tue Dec 15 20:01:55 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module mux3_1_tb $end
+$var wire 32 ! out [31:0] $end
+$var reg 32 " in1 [31:0] $end
+$var reg 32 # in2 [31:0] $end
+$var reg 32 $ in3 [31:0] $end
+$var reg 2 % sel [1:0] $end
+$scope module dut $end
+$var wire 32 & in1 [31:0] $end
+$var wire 32 ' in2 [31:0] $end
+$var wire 32 ( in3 [31:0] $end
+$var wire 2 ) sel [1:0] $end
+$var reg 32 * out [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b100 *
+b0 )
+b1100 (
+b1000 '
+b100 &
+b0 %
+b1100 $
+b1000 #
+b100 "
+b100 !
+$end
+#10
+b1000 !
+b1000 *
+b1 %
+b1 )
+#20
+b1100 !
+b1100 *
+b10 %
+b10 )
+#30
+b0 !
+b0 *
+b11 %
+b11 )
+#40
