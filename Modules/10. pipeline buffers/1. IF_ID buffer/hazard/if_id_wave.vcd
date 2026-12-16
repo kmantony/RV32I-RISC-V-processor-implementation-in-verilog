@@ -1,0 +1,129 @@
+$date
+	Wed Dec 16 19:55:51 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module if_id_tb $end
+$var wire 32 ! PCPlus4D [31:0] $end
+$var wire 32 " PCD [31:0] $end
+$var wire 32 # InstrD [31:0] $end
+$var reg 32 $ PCF [31:0] $end
+$var reg 32 % PCPlus4 [31:0] $end
+$var reg 32 & RD [31:0] $end
+$var reg 1 ' clk $end
+$var reg 1 ( clr $end
+$var reg 1 ) en $end
+$var reg 1 * rst $end
+$scope module dut $end
+$var wire 32 + PCF [31:0] $end
+$var wire 32 , PCPlus4 [31:0] $end
+$var wire 32 - RD [31:0] $end
+$var wire 1 ' clk $end
+$var wire 1 ( clr $end
+$var wire 1 ) en $end
+$var wire 1 * rst $end
+$var reg 32 . InstrD [31:0] $end
+$var reg 32 / PCD [31:0] $end
+$var reg 32 0 PCPlus4D [31:0] $end
+$upscope $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+b0 0
+b0 /
+b0 .
+b0 -
+b0 ,
+b0 +
+1*
+0)
+0(
+0'
+b0 &
+b0 %
+b0 $
+b0 #
+b0 "
+b0 !
+$end
+#5
+1'
+#10
+0'
+b100 %
+b100 ,
+b10100000000000100010011 &
+b10100000000000100010011 -
+1)
+0*
+#15
+b100 !
+b100 0
+b10100000000000100010011 #
+b10100000000000100010011 .
+1'
+#20
+0'
+b1000 %
+b1000 ,
+b100 $
+b100 +
+b110000000000000110010011 &
+b110000000000000110010011 -
+#25
+b1000 !
+b1000 0
+b100 "
+b100 /
+b110000000000000110010011 #
+b110000000000000110010011 .
+1'
+#30
+0'
+b1100 %
+b1100 ,
+b1000 $
+b1000 +
+b1100010000001000110011 &
+b1100010000001000110011 -
+0)
+#35
+1'
+#40
+0'
+1)
+#45
+b1100 !
+b1100 0
+b1000 "
+b1000 /
+b1100010000001000110011 #
+b1100010000001000110011 .
+1'
+#50
+0'
+b10000 %
+b10000 ,
+b1100 $
+b1100 +
+b10000011000001010110011 &
+b10000011000001010110011 -
+1(
+#55
+b0 !
+b0 0
+b0 "
+b0 /
+b0 #
+b0 .
+1'
+#60
+0'

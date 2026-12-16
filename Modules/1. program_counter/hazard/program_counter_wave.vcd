@@ -1,0 +1,55 @@
+$date
+	Wed Dec 16 19:19:23 2026
+$end
+$version
+	Icarus Verilog
+$end
+$timescale
+	1s
+$end
+$scope module program_counter_tb $end
+$var wire 32 ! pc_out [31:0] $end
+$var reg 1 " clk $end
+$var reg 1 # en $end
+$var reg 32 $ pc_in [31:0] $end
+$var reg 1 % rst $end
+$upscope $end
+$enddefinitions $end
+$comment Show the parameter values. $end
+$dumpall
+$end
+#0
+$dumpvars
+1%
+b0 $
+0#
+0"
+bz !
+$end
+#5
+1"
+#10
+0"
+b100 $
+0%
+#15
+1"
+#20
+0"
+b1000 $
+1#
+#25
+1"
+#30
+0"
+b1100 $
+#35
+1"
+#40
+0"
+b10000 $
+0#
+#45
+1"
+#50
+0"
