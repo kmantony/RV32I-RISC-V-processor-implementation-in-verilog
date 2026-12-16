@@ -78,3 +78,6 @@ time | rst | pc | instruction_word | writeback_result
                  105 | 0 | 00000028 | 00000013 | 00000000
 single_cycle_processor_tb.v:21: $finish called at 110 (1s)
 ![five stage pipeline result with values preloaded](images/pipelined%20processor/resultpreloaded.png)
+
+**five stage pipeline architecture with hazard handling:**
+![five stage pipeline with hazard handling cycle architecture](images/hazard%20handling/hazard_handling.png)
